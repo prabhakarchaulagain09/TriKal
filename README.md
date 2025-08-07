@@ -1,161 +1,238 @@
----
+﻿
+# TriKal: A Privacy-First Hybrid AI Second Brain
 
+Author: Prabhakar Chaulagain  
+Date: August 7, 2025
 
----
+## Introduction
 
-<h1 id="trikal-a-privacy-first-hybrid-ai-second-brain">TriKal: A Privacy-First Hybrid AI Second Brain</h1>
-<p>Author: Prabhakar Chaulagain<br>
-Date: August 7, 2025</p>
-<h2 id="introduction">Introduction</h2>
-<p><strong>TriKal</strong> is a decentralized, privacy-focused life management and AI assistant system. It functions as a second brain, capable of summarizing, classifying, organizing, and proactively assisting with personal, academic, and professional activities.</p>
-<p>TriKal combines three core components to create a seamless, intelligent user experience while maintaining complete data privacy:</p>
-<ol>
-<li><strong>Smriti</strong> - The intelligent note-taking and memory management system</li>
-<li><strong>NAS</strong> - The private, local storage infrastructure</li>
-<li><strong>AI</strong> - The hybrid intelligence layer (local processing + online generation)</li>
-</ol>
-<h2 id="system-architecture">System Architecture</h2>
-<p>TriKal is built around a three-component hybrid architecture:</p>
-<h3 id="smriti-memory--notes">1. Smriti (Memory &amp; Notes)</h3>
-<ul>
-<li>Handles note-taking, journaling, and memory organization</li>
-<li>Automatically classifies and organizes content into structured categories</li>
-<li>Manages project tracking, assignments, goals, and calendar integration</li>
-<li>Integrates with messaging platforms like WhatsApp for seamless data capture</li>
-</ul>
-<h3 id="nas-storage">2. NAS (Storage)</h3>
-<ul>
-<li>Provides private, local storage infrastructure</li>
-<li>Hosts the organized memory database</li>
-<li>Ensures no personal data leaves your local network</li>
-<li>Maintains structured directories for different content types</li>
-</ul>
-<h3 id="ai-hybrid-intelligence">3. AI (Hybrid Intelligence)</h3>
-<ul>
-<li><strong>Local AI</strong>: Lightweight model for summarization, classification, and privacy-sensitive processing</li>
-<li><strong>Online AI (Gemini)</strong>: Powerful model for content generation, brainstorming, and idea expansion</li>
-<li><strong>Privacy Bridge</strong>: Sanitized summaries allow online AI access without compromising raw data</li>
-</ul>
-<h2 id="architecture-diagram">Architecture Diagram</h2>
-<pre class=" language-mermaid"><svg id="mermaid-svg-AeIXLzbWW3zy0CJ6" width="100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" height="771.2999267578125" style="max-width: 1316.134765625px;" viewBox="0 0 1316.134765625 771.2999267578125"><style>#mermaid-svg-AeIXLzbWW3zy0CJ6{font-family:"trebuchet ms",verdana,arial,sans-serif;font-size:16px;fill:#000000;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .error-icon{fill:#552222;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .error-text{fill:#552222;stroke:#552222;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .edge-thickness-normal{stroke-width:2px;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .edge-thickness-thick{stroke-width:3.5px;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .edge-pattern-solid{stroke-dasharray:0;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .edge-pattern-dashed{stroke-dasharray:3;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .edge-pattern-dotted{stroke-dasharray:2;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .marker{fill:#666;stroke:#666;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .marker.cross{stroke:#666;}#mermaid-svg-AeIXLzbWW3zy0CJ6 svg{font-family:"trebuchet ms",verdana,arial,sans-serif;font-size:16px;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .label{font-family:"trebuchet ms",verdana,arial,sans-serif;color:#000000;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .cluster-label text{fill:#333;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .cluster-label span{color:#333;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .label text,#mermaid-svg-AeIXLzbWW3zy0CJ6 span{fill:#000000;color:#000000;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .node rect,#mermaid-svg-AeIXLzbWW3zy0CJ6 .node circle,#mermaid-svg-AeIXLzbWW3zy0CJ6 .node ellipse,#mermaid-svg-AeIXLzbWW3zy0CJ6 .node polygon,#mermaid-svg-AeIXLzbWW3zy0CJ6 .node path{fill:#eee;stroke:#999;stroke-width:1px;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .node .label{text-align:center;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .node.clickable{cursor:pointer;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .arrowheadPath{fill:#333333;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .edgePath .path{stroke:#666;stroke-width:1.5px;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .flowchart-link{stroke:#666;fill:none;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .edgeLabel{background-color:white;text-align:center;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .edgeLabel rect{opacity:0.5;background-color:white;fill:white;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .cluster rect{fill:hsl(210,66.6666666667%,95%);stroke:#26a;stroke-width:1px;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .cluster text{fill:#333;}#mermaid-svg-AeIXLzbWW3zy0CJ6 .cluster span{color:#333;}#mermaid-svg-AeIXLzbWW3zy0CJ6 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:"trebuchet ms",verdana,arial,sans-serif;font-size:12px;background:hsl(-160,0%,93.3333333333%);border:1px solid #26a;border-radius:2px;pointer-events:none;z-index:100;}#mermaid-svg-AeIXLzbWW3zy0CJ6:root{--mermaid-font-family:"trebuchet ms",verdana,arial,sans-serif;}#mermaid-svg-AeIXLzbWW3zy0CJ6 flowchart{fill:apa;}</style><g><g class="output"><g class="clusters"><g class="cluster" id="flowchart-subGraph4-986" style="opacity: 1;" transform="translate(658.0673599243164,385.6499786376953)"><rect width="1300.1347198486328" height="755.2999572753906" x="-650.0673599243164" y="-377.6499786376953"></rect><g class="label" transform="translate(0, -363.64996337890625)" id="mermaid-svg-AeIXLzbWW3zy0CJ6Text"><g transform="translate(-49.491668701171875,-13.358329772949219)"><foreignObject width="98.98333740234375" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">TriKal System</div></foreignObject></g></g></g><g class="cluster" id="flowchart-subGraph0-990" style="opacity: 1;" transform="translate(691.6375007629395,238.93331909179688)"><rect width="662.3000030517578" height="411.86663818359375" x="-331.1500015258789" y="-205.93331909179688"></rect><g class="label" transform="translate(0, -191.93331909179688)" id="mermaid-svg-AeIXLzbWW3zy0CJ6Text"><g transform="translate(-56.900001525878906,-13.358329772949219)"><foreignObject width="113.80000305175781" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Smriti (Memory)</div></foreignObject></g></g></g><g class="cluster" id="flowchart-subGraph1-989" style="opacity: 1;" transform="translate(449.16944122314453,616.5832977294922)"><rect width="842.3388824462891" height="243.43331909179688" x="-421.16944122314453" y="-121.71665954589844"></rect><g class="label" transform="translate(0, -107.71665954589844)" id="mermaid-svg-AeIXLzbWW3zy0CJ6Text"><g transform="translate(-52.025001525878906,-13.358329772949219)"><foreignObject width="104.05000305175781" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">NAS (Storage)</div></foreignObject></g></g></g><g class="cluster" id="flowchart-subGraph2-988" style="opacity: 1;" transform="translate(1176.8513870239258,373.1499786376953)"><rect width="222.56666564941406" height="436.86663818359375" x="-111.28333282470703" y="-218.43331909179688"></rect><g class="label" transform="translate(0, -204.43331909179688)" id="mermaid-svg-AeIXLzbWW3zy0CJ6Text"><g transform="translate(-55.59166717529297,-13.358329772949219)"><foreignObject width="111.18333435058594" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">AI (Intelligence)</div></foreignObject></g></g></g><g class="cluster" id="flowchart-Interfaces-987" style="opacity: 1;" transform="translate(1096.0430526733398,689.9416275024414)"><rect width="304.68333435058594" height="96.71665954589844" x="-152.34166717529297" y="-48.35832977294922"></rect><g class="label" transform="translate(0, -34.35832977294922)" id="mermaid-svg-AeIXLzbWW3zy0CJ6Text"><g transform="translate(-35.14167022705078,-13.358329772949219)"><foreignObject width="70.28334045410156" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Interfaces</div></foreignObject></g></g></g></g><g class="edgePaths"><g class="edgePath LS-A1 LE-D1" style="opacity: 1;" id="L-A1-D1"><path class="path" d="M482.43749618530273,104.71665954589844L482.43749618530273,129.71665954589844L482.43749618530273,154.71665954589844L1113.926383972168,198.69295133158064" marker-end="url(https://stackedit.io/app#arrowhead115)" style="fill:none"></path><defs><marker id="arrowhead115" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="strokeWidth" markerWidth="8" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowheadPath" style="stroke-width: 1px; stroke-dasharray: 1px, 0px;"></path></marker></defs></g><g class="edgePath LS-A2 LE-D1" style="opacity: 1;" id="L-A2-D1"><path class="path" d="M685.8791618347168,104.71665954589844L685.8791618347168,129.71665954589844L685.8791618347168,154.71665954589844L1113.926383972168,196.8771885219328" marker-end="url(https://stackedit.io/app#arrowhead116)" style="fill:none"></path><defs><marker id="arrowhead116" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="strokeWidth" markerWidth="8" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowheadPath" style="stroke-width: 1px; stroke-dasharray: 1px, 0px;"></path></marker></defs></g><g class="edgePath LS-A3 LE-D1" style="opacity: 1;" id="L-A3-D1"><path class="path" d="M895.0791664123535,104.71665954589844L895.0791664123535,129.71665954589844L895.0791664123535,154.71665954589844L1113.926383972168,192.27567048629498" marker-end="url(https://stackedit.io/app#arrowhead117)" style="fill:none"></path><defs><marker id="arrowhead117" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="strokeWidth" markerWidth="8" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowheadPath" style="stroke-width: 1px; stroke-dasharray: 1px, 0px;"></path></marker></defs></g><g class="edgePath LS-D1 LE-D2" style="opacity: 1;" id="L-D1-D2"><path class="path" d="M1176.8513870239258,226.43331909179688L1176.8513870239258,251.43331909179688L1176.8513870239258,276.4333190917969" marker-end="url(https://stackedit.io/app#arrowhead118)" style="fill:none"></path><defs><marker id="arrowhead118" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="strokeWidth" markerWidth="8" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowheadPath" style="stroke-width: 1px; stroke-dasharray: 1px, 0px;"></path></marker></defs></g><g class="edgePath LS-D2 LE-B1" style="opacity: 1;" id="L-D2-B1"><path class="path" d="M1149.9750164114896,323.1499786376953L1121.2097206115723,348.1499786376953L619.7875022888184,390.35231935621334" marker-end="url(https://stackedit.io/app#arrowhead119)" style="fill:none"></path><defs><marker id="arrowhead119" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="strokeWidth" markerWidth="8" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowheadPath" style="stroke-width: 1px; stroke-dasharray: 1px, 0px;"></path></marker></defs></g><g class="edgePath LS-B1 LE-C1" style="opacity: 1;" id="L-B1-C1"><path class="path" d="M546.6458320617676,419.86663818359375L546.6458320617676,444.86663818359375L546.6458320617676,469.86663818359375L546.6458320617676,494.86663818359375L546.6458320617676,519.8666381835938" marker-end="url(https://stackedit.io/app#arrowhead120)" style="fill:none"></path><defs><marker id="arrowhead120" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="strokeWidth" markerWidth="8" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowheadPath" style="stroke-width: 1px; stroke-dasharray: 1px, 0px;"></path></marker></defs></g><g class="edgePath LS-C1 LE-C2" style="opacity: 1;" id="L-C1-C2"><path class="path" d="M471.2708320617676,551.7180556391689L117.47222137451172,591.5832977294922L117.47222137451172,616.5832977294922L117.47222137451172,641.5832977294922L117.9722213745117,667.0832977294922" marker-end="url(https://stackedit.io/app#arrowhead121)" style="fill:none"></path><defs><marker id="arrowhead121" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="strokeWidth" markerWidth="8" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowheadPath" style="stroke-width: 1px; stroke-dasharray: 1px, 0px;"></path></marker></defs></g><g class="edgePath LS-C1 LE-C3" style="opacity: 1;" id="L-C1-C3"><path class="path" d="M471.2708320617676,557.613398464789L293.31666564941406,591.5832977294922L293.31666564941406,616.5832977294922L293.31666564941406,641.5832977294922L293.81666564941406,667.0832977294921" marker-end="url(https://stackedit.io/app#arrowhead122)" style="fill:none"></path><defs><marker id="arrowhead122" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="strokeWidth" markerWidth="8" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowheadPath" style="stroke-width: 1px; stroke-dasharray: 1px, 0px;"></path></marker></defs></g><g class="edgePath LS-C1 LE-C4" style="opacity: 1;" id="L-C1-C4"><path class="path" d="M509.86675809298896,566.5832977294922L470.5027770996094,591.5832977294922L470.5027770996094,616.5832977294922L470.5027770996094,641.5832977294922L471.0027770996094,667.0832977294922" marker-end="url(https://stackedit.io/app#arrowhead123)" style="fill:none"></path><defs><marker id="arrowhead123" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="strokeWidth" markerWidth="8" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowheadPath" style="stroke-width: 1px; stroke-dasharray: 1px, 0px;"></path></marker></defs></g><g class="edgePath LS-C1 LE-C5" style="opacity: 1;" id="L-C1-C5"><path class="path" d="M583.4249060305463,566.5832977294922L622.7888870239258,591.5832977294922L622.7888870239258,616.5832977294922L622.7888870239258,641.5832977294922L623.2888870239259,667.0832977294922" marker-end="url(https://stackedit.io/app#arrowhead124)" style="fill:none"></path><defs><marker id="arrowhead124" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="strokeWidth" markerWidth="8" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowheadPath" style="stroke-width: 1px; stroke-dasharray: 1px, 0px;"></path></marker></defs></g><g class="edgePath LS-C1 LE-C6" style="opacity: 1;" id="L-C1-C6"><path class="path" d="M622.0208320617676,559.0278871561309L777.2999954223633,591.5832977294922L777.2999954223633,616.5832977294922L777.2999954223633,641.5832977294922L777.7999954223621,667.0832977294923" marker-end="url(https://stackedit.io/app#arrowhead125)" style="fill:none"></path><defs><marker id="arrowhead125" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="strokeWidth" markerWidth="8" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowheadPath" style="stroke-width: 1px; stroke-dasharray: 1px, 0px;"></path></marker></defs></g><g class="edgePath LS-D2 LE-D3" style="opacity: 1;" id="L-D2-D3"><path class="path" d="M1176.8513870239258,323.1499786376953L1176.8513870239258,348.1499786376953L1176.8513870239258,373.1499786376953" marker-end="url(https://stackedit.io/app#arrowhead126)" style="fill:none"></path><defs><marker id="arrowhead126" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="strokeWidth" markerWidth="8" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowheadPath" style="stroke-width: 1px; stroke-dasharray: 1px, 0px;"></path></marker></defs></g><g class="edgePath LS-D3 LE-D4" style="opacity: 1;" id="L-D3-D4"><path class="path" d="M1176.8513870239258,419.86663818359375L1176.8513870239258,444.86663818359375L1176.8513870239258,469.86663818359375L1176.8513870239258,494.86663818359375L1176.8513870239258,519.8666381835938" marker-end="url(https://stackedit.io/app#arrowhead127)" style="fill:none"></path><defs><marker id="arrowhead127" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="strokeWidth" markerWidth="8" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowheadPath" style="stroke-width: 1px; stroke-dasharray: 1px, 0px;"></path></marker></defs></g><g class="edgePath LS-D4 LE-E1" style="opacity: 1;" id="L-D4-E1"><path class="path" d="M1176.8513870239258,566.5832977294922L1176.8513870239258,591.5832977294922L1176.8513870239258,616.5832977294922L1176.8513870239258,641.5832977294922L1176.8513870239258,666.5832977294922" marker-end="url(https://stackedit.io/app#arrowhead128)" style="fill:none"></path><defs><marker id="arrowhead128" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="strokeWidth" markerWidth="8" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowheadPath" style="stroke-width: 1px; stroke-dasharray: 1px, 0px;"></path></marker></defs></g><g class="edgePath LS-C1 LE-E2" style="opacity: 1;" id="L-C1-E2"><path class="path" d="M622.0208320617676,556.3756035735626L823.8194389343262,591.5832977294922L823.8194389343262,616.5832977294922L823.8194389343262,641.5832977294922L978.7013854980469,677.1323141117477" marker-end="url(https://stackedit.io/app#arrowhead129)" style="fill:none"></path><defs><marker id="arrowhead129" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="strokeWidth" markerWidth="8" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowheadPath" style="stroke-width: 1px; stroke-dasharray: 1px, 0px;"></path></marker></defs></g></g><g class="edgeLabels"><g class="edgeLabel" style="opacity: 1;" transform=""><g transform="translate(0,0)" class="label"><rect rx="0" ry="0" width="0" height="0"></rect><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span id="L-L-A1-D1" class="edgeLabel L-LS-A1' L-LE-D1"></span></div></foreignObject></g></g><g class="edgeLabel" style="opacity: 1;" transform=""><g transform="translate(0,0)" class="label"><rect rx="0" ry="0" width="0" height="0"></rect><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span id="L-L-A2-D1" class="edgeLabel L-LS-A2' L-LE-D1"></span></div></foreignObject></g></g><g class="edgeLabel" style="opacity: 1;" transform=""><g transform="translate(0,0)" class="label"><rect rx="0" ry="0" width="0" height="0"></rect><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span id="L-L-A3-D1" class="edgeLabel L-LS-A3' L-LE-D1"></span></div></foreignObject></g></g><g class="edgeLabel" style="opacity: 1;" transform=""><g transform="translate(0,0)" class="label"><rect rx="0" ry="0" width="0" height="0"></rect><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span id="L-L-D1-D2" class="edgeLabel L-LS-D1' L-LE-D2"></span></div></foreignObject></g></g><g class="edgeLabel" style="opacity: 1;" transform=""><g transform="translate(0,0)" class="label"><rect rx="0" ry="0" width="0" height="0"></rect><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span id="L-L-D2-B1" class="edgeLabel L-LS-D2' L-LE-B1"></span></div></foreignObject></g></g><g class="edgeLabel" style="opacity: 1;" transform=""><g transform="translate(0,0)" class="label"><rect rx="0" ry="0" width="0" height="0"></rect><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span id="L-L-B1-C1" class="edgeLabel L-LS-B1' L-LE-C1"></span></div></foreignObject></g></g><g class="edgeLabel" style="opacity: 1;" transform=""><g transform="translate(0,0)" class="label"><rect rx="0" ry="0" width="0" height="0"></rect><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span id="L-L-C1-C2" class="edgeLabel L-LS-C1' L-LE-C2"></span></div></foreignObject></g></g><g class="edgeLabel" style="opacity: 1;" transform=""><g transform="translate(0,0)" class="label"><rect rx="0" ry="0" width="0" height="0"></rect><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span id="L-L-C1-C3" class="edgeLabel L-LS-C1' L-LE-C3"></span></div></foreignObject></g></g><g class="edgeLabel" style="opacity: 1;" transform=""><g transform="translate(0,0)" class="label"><rect rx="0" ry="0" width="0" height="0"></rect><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span id="L-L-C1-C4" class="edgeLabel L-LS-C1' L-LE-C4"></span></div></foreignObject></g></g><g class="edgeLabel" style="opacity: 1;" transform=""><g transform="translate(0,0)" class="label"><rect rx="0" ry="0" width="0" height="0"></rect><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span id="L-L-C1-C5" class="edgeLabel L-LS-C1' L-LE-C5"></span></div></foreignObject></g></g><g class="edgeLabel" style="opacity: 1;" transform=""><g transform="translate(0,0)" class="label"><rect rx="0" ry="0" width="0" height="0"></rect><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span id="L-L-C1-C6" class="edgeLabel L-LS-C1' L-LE-C6"></span></div></foreignObject></g></g><g class="edgeLabel" style="opacity: 1;" transform=""><g transform="translate(0,0)" class="label"><rect rx="0" ry="0" width="0" height="0"></rect><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span id="L-L-D2-D3" class="edgeLabel L-LS-D2' L-LE-D3"></span></div></foreignObject></g></g><g class="edgeLabel" style="opacity: 1;" transform=""><g transform="translate(0,0)" class="label"><rect rx="0" ry="0" width="0" height="0"></rect><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span id="L-L-D3-D4" class="edgeLabel L-LS-D3' L-LE-D4"></span></div></foreignObject></g></g><g class="edgeLabel" style="opacity: 1;" transform=""><g transform="translate(0,0)" class="label"><rect rx="0" ry="0" width="0" height="0"></rect><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span id="L-L-D4-E1" class="edgeLabel L-LS-D4' L-LE-E1"></span></div></foreignObject></g></g><g class="edgeLabel" style="opacity: 1;" transform=""><g transform="translate(0,0)" class="label"><rect rx="0" ry="0" width="0" height="0"></rect><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span id="L-L-C1-E2" class="edgeLabel L-LS-C1' L-LE-E2"></span></div></foreignObject></g></g></g><g class="nodes"><g class="node default" style="opacity: 1;" id="flowchart-E1-954" transform="translate(1176.8513870239258,689.9416275024414)"><rect rx="0" ry="0" x="-36.53333282470703" y="-23.35832977294922" width="73.06666564941406" height="46.71665954589844" class="label-container"></rect><g class="label" transform="translate(0,0)"><g transform="translate(-26.53333282470703,-13.358329772949219)"><foreignObject width="53.06666564941406" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Web UI</div></foreignObject></g></g></g><g class="node default" style="opacity: 1;" id="flowchart-E2-955" transform="translate(1034.5097198486328,689.9416275024414)"><rect rx="0" ry="0" x="-55.80833435058594" y="-23.35832977294922" width="111.61666870117188" height="46.71665954589844" class="label-container"></rect><g class="label" transform="translate(0,0)"><g transform="translate(-45.80833435058594,-13.358329772949219)"><foreignObject width="91.61666870117188" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Desktop App</div></foreignObject></g></g></g><g class="node default" style="opacity: 1;" id="flowchart-D1-950" transform="translate(1176.8513870239258,203.07498931884766)"><rect rx="0" ry="0" x="-62.92500305175781" y="-23.35832977294922" width="125.85000610351562" height="46.71665954589844" class="label-container"></rect><g class="label" transform="translate(0,0)"><g transform="translate(-52.92500305175781,-13.358329772949219)"><foreignObject width="105.85000610351562" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Local AI Model</div></foreignObject></g></g></g><g class="node default" style="opacity: 1;" id="flowchart-D2-951" transform="translate(1176.8513870239258,299.7916488647461)"><rect rx="0" ry="0" x="-53.125" y="-23.35832977294922" width="106.25" height="46.71665954589844" class="label-container"></rect><g class="label" transform="translate(0,0)"><g transform="translate(-43.125,-13.358329772949219)"><foreignObject width="86.25" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Summarizer</div></foreignObject></g></g></g><g class="node default" style="opacity: 1;" id="flowchart-D3-952" transform="translate(1176.8513870239258,396.50830841064453)"><rect rx="0" ry="0" x="-50.458335876464844" y="-23.35832977294922" width="100.91667175292969" height="46.71665954589844" class="label-container"></rect><g class="label" transform="translate(0,0)"><g transform="translate(-40.458335876464844,-13.358329772949219)"><foreignObject width="80.91667175292969" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Gemini API</div></foreignObject></g></g></g><g class="node default" style="opacity: 1;" id="flowchart-D4-953" transform="translate(1176.8513870239258,543.224967956543)"><rect rx="0" ry="0" x="-76.28333282470703" y="-23.35832977294922" width="152.56666564941406" height="46.71665954589844" class="label-container"></rect><g class="label" transform="translate(0,0)"><g transform="translate(-66.28333282470703,-13.358329772949219)"><foreignObject width="132.56666564941406" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Content Generator</div></foreignObject></g></g></g><g class="node default" style="opacity: 1;" id="flowchart-C1-944" transform="translate(546.6458320617676,543.224967956543)"><rect rx="0" ry="0" x="-75.375" y="-23.35832977294922" width="150.75" height="46.71665954589844" class="label-container"></rect><g class="label" transform="translate(0,0)"><g transform="translate(-65.375,-13.358329772949219)"><foreignObject width="130.75" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Memory Database</div></foreignObject></g></g></g><g class="node default" style="opacity: 1;" id="flowchart-C2-945" transform="translate(117.47222137451172,689.9416275024414)"><polygon points="-15.572219848632812,0 70.0138931274414,0 93.37222290039062,-46.71665954589844 7.786109924316406,-46.71665954589844" transform="translate(-38.900001525878906,23.35832977294922)" class="label-container"></polygon><g class="label" transform="translate(0,0)"><g transform="translate(-28.900001525878906,-13.358329772949219)"><foreignObject width="57.80000305175781" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Projects</div></foreignObject></g></g></g><g class="node default" style="opacity: 1;" id="flowchart-C3-946" transform="translate(293.31666564941406,689.9416275024414)"><polygon points="-15.572219848632812,0 103.81389617919922,0 127.17222595214844,-46.71665954589844 7.786109924316406,-46.71665954589844" transform="translate(-55.80000305175781,23.35832977294922)" class="label-container"></polygon><g class="label" transform="translate(0,0)"><g transform="translate(-45.80000305175781,-13.358329772949219)"><foreignObject width="91.60000610351562" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Assignments</div></foreignObject></g></g></g><g class="node default" style="opacity: 1;" id="flowchart-C4-947" transform="translate(470.5027770996094,689.9416275024414)"><polygon points="-15.572219848632812,0 72.69722747802734,0 96.05555725097656,-46.71665954589844 7.786109924316406,-46.71665954589844" transform="translate(-40.241668701171875,23.35832977294922)" class="label-container"></polygon><g class="label" transform="translate(0,0)"><g transform="translate(-30.241668701171875,-13.358329772949219)"><foreignObject width="60.48333740234375" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Journals</div></foreignObject></g></g></g><g class="node default" style="opacity: 1;" id="flowchart-C5-948" transform="translate(622.7888870239258,689.9416275024414)"><polygon points="-15.572219848632812,0 54.013893127441406,0 77.37222290039062,-46.71665954589844 7.786109924316406,-46.71665954589844" transform="translate(-30.900001525878906,23.35832977294922)" class="label-container"></polygon><g class="label" transform="translate(0,0)"><g transform="translate(-20.900001525878906,-13.358329772949219)"><foreignObject width="41.80000305175781" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Goals</div></foreignObject></g></g></g><g class="node default" style="opacity: 1;" id="flowchart-C6-949" transform="translate(777.2999954223633,689.9416275024414)"><polygon points="-15.572219848632812,0 77.14722442626953,0 100.50555419921875,-46.71665954589844 7.786109924316406,-46.71665954589844" transform="translate(-42.46666717529297,23.35832977294922)" class="label-container"></polygon><g class="label" transform="translate(0,0)"><g transform="translate(-32.46666717529297,-13.358329772949219)"><foreignObject width="64.93333435058594" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Calendar</div></foreignObject></g></g></g><g class="node default" style="opacity: 1;" id="flowchart-A1-938" transform="translate(482.43749618530273,81.35832977294922)"><rect rx="0" ry="0" x="-86.94999694824219" y="-23.35832977294922" width="173.89999389648438" height="46.71665954589844" class="label-container"></rect><g class="label" transform="translate(0,0)"><g transform="translate(-76.94999694824219,-13.358329772949219)"><foreignObject width="153.89999389648438" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">WhatsApp Integration</div></foreignObject></g></g></g><g class="node default" style="opacity: 1;" id="flowchart-A2-939" transform="translate(685.8791618347168,81.35832977294922)"><rect rx="0" ry="0" x="-66.49166870117188" y="-23.35832977294922" width="132.98333740234375" height="46.71665954589844" class="label-container"></rect><g class="label" transform="translate(0,0)"><g transform="translate(-56.491668701171875,-13.358329772949219)"><foreignObject width="112.98333740234375" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Voice/Text Input</div></foreignObject></g></g></g><g class="node default" style="opacity: 1;" id="flowchart-A3-940" transform="translate(895.0791664123535,81.35832977294922)"><rect rx="0" ry="0" x="-92.70833587646484" y="-23.35832977294922" width="185.4166717529297" height="46.71665954589844" class="label-container"></rect><g class="label" transform="translate(0,0)"><g transform="translate(-82.70833587646484,-13.358329772949219)"><foreignObject width="165.4166717529297" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Calendar &amp; Tasks Sync</div></foreignObject></g></g></g><g class="node default" style="opacity: 1;" id="flowchart-B1-941" transform="translate(546.6458320617676,396.50830841064453)"><rect rx="0" ry="0" x="-73.14167022705078" y="-23.35832977294922" width="146.28334045410156" height="46.71665954589844" class="label-container"></rect><g class="label" transform="translate(0,0)"><g transform="translate(-63.14167022705078,-13.358329772949219)"><foreignObject width="126.28334045410156" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Content Classifier</div></foreignObject></g></g></g><g class="node default" style="opacity: 1;" id="flowchart-B2-942" transform="translate(733.7374992370605,396.50830841064453)"><rect rx="0" ry="0" x="-63.94999694824219" y="-23.35832977294922" width="127.89999389648438" height="46.71665954589844" class="label-container"></rect><g class="label" transform="translate(0,0)"><g transform="translate(-53.94999694824219,-13.358329772949219)"><foreignObject width="107.89999389648438" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Project Tracker</div></foreignObject></g></g></g><g class="node default" style="opacity: 1;" id="flowchart-B3-943" transform="translate(917.7374992370605,396.50830841064453)"><rect rx="0" ry="0" x="-70.05000305175781" y="-23.35832977294922" width="140.10000610351562" height="46.71665954589844" class="label-container"></rect><g class="label" transform="translate(0,0)"><g transform="translate(-60.05000305175781,-13.358329772949219)"><foreignObject width="120.10000610351562" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Journal Manager</div></foreignObject></g></g></g></g></g></g></svg></pre>
-<h2 id="data-flow--privacy-architecture">Data Flow &amp; Privacy Architecture</h2>
-<pre class=" language-mermaid"><svg id="mermaid-svg-iIcSTQBPx5hg3uR8" width="100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" height="449.58331298828125" style="max-width: 481.7083740234375px;" viewBox="0 0 481.7083740234375 449.58331298828125"><style>#mermaid-svg-iIcSTQBPx5hg3uR8{font-family:"trebuchet ms",verdana,arial,sans-serif;font-size:16px;fill:#000000;}#mermaid-svg-iIcSTQBPx5hg3uR8 .error-icon{fill:#552222;}#mermaid-svg-iIcSTQBPx5hg3uR8 .error-text{fill:#552222;stroke:#552222;}#mermaid-svg-iIcSTQBPx5hg3uR8 .edge-thickness-normal{stroke-width:2px;}#mermaid-svg-iIcSTQBPx5hg3uR8 .edge-thickness-thick{stroke-width:3.5px;}#mermaid-svg-iIcSTQBPx5hg3uR8 .edge-pattern-solid{stroke-dasharray:0;}#mermaid-svg-iIcSTQBPx5hg3uR8 .edge-pattern-dashed{stroke-dasharray:3;}#mermaid-svg-iIcSTQBPx5hg3uR8 .edge-pattern-dotted{stroke-dasharray:2;}#mermaid-svg-iIcSTQBPx5hg3uR8 .marker{fill:#666;stroke:#666;}#mermaid-svg-iIcSTQBPx5hg3uR8 .marker.cross{stroke:#666;}#mermaid-svg-iIcSTQBPx5hg3uR8 svg{font-family:"trebuchet ms",verdana,arial,sans-serif;font-size:16px;}#mermaid-svg-iIcSTQBPx5hg3uR8 .label{font-family:"trebuchet ms",verdana,arial,sans-serif;color:#000000;}#mermaid-svg-iIcSTQBPx5hg3uR8 .cluster-label text{fill:#333;}#mermaid-svg-iIcSTQBPx5hg3uR8 .cluster-label span{color:#333;}#mermaid-svg-iIcSTQBPx5hg3uR8 .label text,#mermaid-svg-iIcSTQBPx5hg3uR8 span{fill:#000000;color:#000000;}#mermaid-svg-iIcSTQBPx5hg3uR8 .node rect,#mermaid-svg-iIcSTQBPx5hg3uR8 .node circle,#mermaid-svg-iIcSTQBPx5hg3uR8 .node ellipse,#mermaid-svg-iIcSTQBPx5hg3uR8 .node polygon,#mermaid-svg-iIcSTQBPx5hg3uR8 .node path{fill:#eee;stroke:#999;stroke-width:1px;}#mermaid-svg-iIcSTQBPx5hg3uR8 .node .label{text-align:center;}#mermaid-svg-iIcSTQBPx5hg3uR8 .node.clickable{cursor:pointer;}#mermaid-svg-iIcSTQBPx5hg3uR8 .arrowheadPath{fill:#333333;}#mermaid-svg-iIcSTQBPx5hg3uR8 .edgePath .path{stroke:#666;stroke-width:1.5px;}#mermaid-svg-iIcSTQBPx5hg3uR8 .flowchart-link{stroke:#666;fill:none;}#mermaid-svg-iIcSTQBPx5hg3uR8 .edgeLabel{background-color:white;text-align:center;}#mermaid-svg-iIcSTQBPx5hg3uR8 .edgeLabel rect{opacity:0.5;background-color:white;fill:white;}#mermaid-svg-iIcSTQBPx5hg3uR8 .cluster rect{fill:hsl(210,66.6666666667%,95%);stroke:#26a;stroke-width:1px;}#mermaid-svg-iIcSTQBPx5hg3uR8 .cluster text{fill:#333;}#mermaid-svg-iIcSTQBPx5hg3uR8 .cluster span{color:#333;}#mermaid-svg-iIcSTQBPx5hg3uR8 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:"trebuchet ms",verdana,arial,sans-serif;font-size:12px;background:hsl(-160,0%,93.3333333333%);border:1px solid #26a;border-radius:2px;pointer-events:none;z-index:100;}#mermaid-svg-iIcSTQBPx5hg3uR8:root{--mermaid-font-family:"trebuchet ms",verdana,arial,sans-serif;}#mermaid-svg-iIcSTQBPx5hg3uR8 flowchart{fill:apa;}</style><g><g class="output"><g class="clusters"></g><g class="edgePaths"><g class="edgePath LS-U1 LE-L1" style="opacity: 1;" id="L-U1-L1"><path class="path" d="M267.3375053405762,54.71665954589844L267.3375053405762,79.71665954589844L267.3375053405762,104.71665954589844" marker-end="url(https://stackedit.io/app#arrowhead130)" style="fill:none"></path><defs><marker id="arrowhead130" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="strokeWidth" markerWidth="8" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowheadPath" style="stroke-width: 1px; stroke-dasharray: 1px, 0px;"></path></marker></defs></g><g class="edgePath LS-L1 LE-S1" style="opacity: 1;" id="L-L1-S1"><path class="path" d="M213.28085891685234,151.43331909179688L155.4250030517578,176.43331909179688L155.4250030517578,201.43331909179688" marker-end="url(https://stackedit.io/app#arrowhead131)" style="fill:none"></path><defs><marker id="arrowhead131" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="strokeWidth" markerWidth="8" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowheadPath" style="stroke-width: 1px; stroke-dasharray: 1px, 0px;"></path></marker></defs></g><g class="edgePath LS-L1 LE-D1" style="opacity: 1;" id="L-L1-D1"><path class="path" d="M321.39415176430003,151.43331909179688L379.25000762939453,176.43331909179688L379.25000762939453,201.43331909179688" marker-end="url(https://stackedit.io/app#arrowhead132)" style="fill:none"></path><defs><marker id="arrowhead132" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="strokeWidth" markerWidth="8" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowheadPath" style="stroke-width: 1px; stroke-dasharray: 1px, 0px;"></path></marker></defs></g><g class="edgePath LS-S1 LE-G1" style="opacity: 1;" id="L-S1-G1"><path class="path" d="M155.4250030517578,248.1499786376953L155.4250030517578,273.1499786376953L155.4250030517578,298.1499786376953" marker-end="url(https://stackedit.io/app#arrowhead133)" style="fill:none"></path><defs><marker id="arrowhead133" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="strokeWidth" markerWidth="8" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowheadPath" style="stroke-width: 1px; stroke-dasharray: 1px, 0px;"></path></marker></defs></g><g class="edgePath LS-G1 LE-N1" style="opacity: 1;" id="L-G1-N1"><path class="path" d="M155.4250030517578,344.86663818359375L155.4250030517578,369.86663818359375L155.4250030517578,394.86663818359375" marker-end="url(https://stackedit.io/app#arrowhead134)" style="fill:none;stroke-width:2px;stroke-dasharray:3;"></path><defs><marker id="arrowhead134" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="strokeWidth" markerWidth="8" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowheadPath" style="stroke-width: 1px; stroke-dasharray: 1px, 0px;"></path></marker></defs></g></g><g class="edgeLabels"><g class="edgeLabel" style="opacity: 1;" transform=""><g transform="translate(0,0)" class="label"><rect rx="0" ry="0" width="0" height="0"></rect><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span id="L-L-U1-L1" class="edgeLabel L-LS-U1' L-LE-L1"></span></div></foreignObject></g></g><g class="edgeLabel" style="opacity: 1;" transform=""><g transform="translate(0,0)" class="label"><rect rx="0" ry="0" width="0" height="0"></rect><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span id="L-L-L1-S1" class="edgeLabel L-LS-L1' L-LE-S1"></span></div></foreignObject></g></g><g class="edgeLabel" style="opacity: 1;" transform=""><g transform="translate(0,0)" class="label"><rect rx="0" ry="0" width="0" height="0"></rect><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span id="L-L-L1-D1" class="edgeLabel L-LS-L1' L-LE-D1"></span></div></foreignObject></g></g><g class="edgeLabel" style="opacity: 1;" transform=""><g transform="translate(0,0)" class="label"><rect rx="0" ry="0" width="0" height="0"></rect><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span id="L-L-S1-G1" class="edgeLabel L-LS-S1' L-LE-G1"></span></div></foreignObject></g></g><g class="edgeLabel" style="opacity: 1;" transform=""><g transform="translate(0,0)" class="label"><rect rx="0" ry="0" width="0" height="0"></rect><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span id="L-L-G1-N1" class="edgeLabel L-LS-G1' L-LE-N1"></span></div></foreignObject></g></g></g><g class="nodes"><g class="node default" style="opacity: 1;" id="flowchart-U1-1001" transform="translate(267.3375053405762,31.35832977294922)"><rect rx="0" ry="0" x="-46.916664123535156" y="-23.35832977294922" width="93.83332824707031" height="46.71665954589844" class="label-container"></rect><g class="label" transform="translate(0,0)"><g transform="translate(-36.916664123535156,-13.358329772949219)"><foreignObject width="73.83332824707031" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">User Input</div></foreignObject></g></g></g><g class="node default" style="opacity: 1;" id="flowchart-L1-1002" transform="translate(267.3375053405762,128.07498931884766)"><rect rx="0" ry="0" x="-62.92500305175781" y="-23.35832977294922" width="125.85000610351562" height="46.71665954589844" class="label-container"></rect><g class="label" transform="translate(0,0)"><g transform="translate(-52.92500305175781,-13.358329772949219)"><foreignObject width="105.85000610351562" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Local AI Model</div></foreignObject></g></g></g><g class="node default" style="opacity: 1;" id="flowchart-S1-1004" transform="translate(155.4250030517578,224.7916488647461)"><rect rx="0" ry="0" x="-79.36666870117188" y="-23.35832977294922" width="158.73333740234375" height="46.71665954589844" class="label-container"></rect><g class="label" transform="translate(0,0)"><g transform="translate(-69.36666870117188,-13.358329772949219)"><foreignObject width="138.73333740234375" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Sanitized Summary</div></foreignObject></g></g></g><g class="node default" style="opacity: 1;" id="flowchart-D1-1006" transform="translate(379.25000762939453,224.7916488647461)"><rect rx="0" ry="0" x="-94.45833587646484" y="-23.35832977294922" width="188.9166717529297" height="46.71665954589844" class="label-container"></rect><g class="label" transform="translate(0,0)"><g transform="translate(-84.45833587646484,-13.358329772949219)"><foreignObject width="168.9166717529297" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Smriti DB - Private NAS</div></foreignObject></g></g></g><g class="node default" style="opacity: 1;" id="flowchart-G1-1008" transform="translate(155.4250030517578,321.50830841064453)"><rect rx="0" ry="0" x="-50.458335876464844" y="-23.35832977294922" width="100.91667175292969" height="46.71665954589844" class="label-container"></rect><g class="label" transform="translate(0,0)"><g transform="translate(-40.458335876464844,-13.358329772949219)"><foreignObject width="80.91667175292969" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Gemini API</div></foreignObject></g></g></g><g class="node default" style="opacity: 1;" id="flowchart-N1-1010" transform="translate(155.4250030517578,418.22496795654297)"><rect rx="0" ry="0" x="-147.4250030517578" y="-23.35832977294922" width="294.8500061035156" height="46.71665954589844" class="label-container"></rect><g class="label" transform="translate(0,0)"><g transform="translate(-137.4250030517578,-13.358329772949219)"><foreignObject width="274.8500061035156" height="26.716659545898438"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;">Note: Gemini never accesses raw data</div></foreignObject></g></g></g></g></g></g></svg></pre>
-<h2 id="core-features">Core Features</h2>
-<h3 id="smriti-features">Smriti Features</h3>
-<ul>
-<li><strong>Automatic Content Classification</strong>: Identifies projects, tasks, journals, and goals from conversations</li>
-<li><strong>Intelligent Organization</strong>: Stores content in structured categories automatically</li>
-<li><strong>Context Linking</strong>: Connects related tasks, projects, and memories</li>
-<li><strong>Multi-platform Integration</strong>: WhatsApp, Google Calendar, Google Tasks</li>
-</ul>
-<h3 id="nas-features">NAS Features</h3>
-<ul>
-<li><strong>Private Storage</strong>: All personal data remains on your local network</li>
-<li><strong>Structured Organization</strong>: Clean directory structure for different content types</li>
-<li><strong>Sync Capabilities</strong>: Desktop and web app synchronization</li>
-<li><strong>Backup &amp; Security</strong>: Local control over your data</li>
-</ul>
-<h3 id="ai-features">AI Features</h3>
-<ul>
-<li><strong>Privacy-First Processing</strong>: Local AI handles all sensitive data</li>
-<li><strong>Smart Summarization</strong>: Creates privacy-safe summaries for online processing</li>
-<li><strong>Content Generation</strong>: Uses Gemini API for writing assistance and brainstorming</li>
-<li><strong>Intelligent Assistance</strong>: Email drafting, message composition, idea expansion</li>
-</ul>
-<h2 id="component-details">Component Details</h2>
-<h3 id="smriti-memory-management">Smriti (Memory Management)</h3>
-<p><strong>Purpose</strong>: Intelligent note-taking and life organization</p>
-<p><strong>Capabilities</strong>:</p>
-<ul>
-<li>WhatsApp chat analysis and project extraction</li>
-<li>Calendar event and task management</li>
-<li>Journal and reflection organization</li>
-<li>Goal tracking and progress monitoring</li>
-<li>Automatic content classification</li>
-</ul>
-<p><strong>Data Structure</strong>:</p>
-<ul>
-<li><code>/Projects/</code> - Work and personal project tracking</li>
-<li><code>/Assignments/</code> - Academic and professional tasks</li>
-<li><code>/Journals/</code> - Daily reflections and thoughts</li>
-<li><code>/Goals/</code> - Short and long-term objectives</li>
-<li><code>/Calendar/</code> - Events and scheduling data</li>
-</ul>
-<h3 id="nas-storage-infrastructure">NAS (Storage Infrastructure)</h3>
-<p><strong>Purpose</strong>: Private, local data storage and management</p>
-<p><strong>Features</strong>:</p>
-<ul>
-<li>Complete data ownership and control</li>
-<li>No cloud dependencies for personal information</li>
-<li>Fast local access and synchronization</li>
-<li>Structured file organization</li>
-<li>Backup and recovery capabilities</li>
-</ul>
-<h3 id="ai-hybrid-intelligence-layer">AI (Hybrid Intelligence Layer)</h3>
-<p><strong>Purpose</strong>: Intelligent processing while maintaining privacy</p>
-<p><strong>Local AI</strong>:</p>
-<ul>
-<li>Fast summarization using quantized models</li>
-<li>Named Entity Recognition (NER)</li>
-<li>Content classification</li>
-<li>Privacy-sensitive data processing</li>
-</ul>
-<p><strong>Online AI (Gemini)</strong>:</p>
-<ul>
-<li>Content generation and writing assistance</li>
-<li>Brainstorming and idea expansion</li>
-<li>Email and message composition</li>
-<li>Creative writing support</li>
-</ul>
-<h2 id="user-interfaces">User Interfaces</h2>
-<h3 id="web-ui">Web UI</h3>
-<ul>
-<li>Planning and organization dashboard</li>
-<li>Content generation tools</li>
-<li>Summary and analysis views</li>
-<li>Integration management</li>
-</ul>
-<h3 id="desktop-app">Desktop App</h3>
-<ul>
-<li>Direct NAS synchronization</li>
-<li>Offline access to memories</li>
-<li>Local file management</li>
-<li>System configuration</li>
-</ul>
-<h2 id="roadmap">Roadmap</h2>
-<p><strong>Completed Components</strong>:</p>
-<ul>
-<li><strong>Smriti</strong>: WhatsApp integration and content classification</li>
-<li><strong>NAS</strong>: Memory storage and organization system</li>
-<li><strong>AI</strong>: Local processing and calendar sync</li>
-</ul>
-<p><strong>In Development</strong>:</p>
-<ul>
-<li><strong>AI</strong>: Gemini integration for content generation</li>
-<li><strong>Interfaces</strong>: Web and desktop UI improvements</li>
-<li><strong>Smriti</strong>: Voice command support</li>
-</ul>
-<h2 id="future-enhancements">Future Enhancements</h2>
-<h3 id="smriti-expansion">Smriti Expansion</h3>
-<ul>
-<li>Advanced journaling prompts based on memory patterns</li>
-<li>Visual timeline of activities and goals</li>
-<li>Enhanced project collaboration features</li>
-</ul>
-<h3 id="nas-improvements">NAS Improvements</h3>
-<ul>
-<li>Advanced search and retrieval capabilities</li>
-<li>Multi-device synchronization</li>
-<li>Enhanced backup strategies</li>
-</ul>
-<h3 id="ai-evolution">AI Evolution</h3>
-<ul>
-<li>Offline voice assistant integration</li>
-<li>Email client integration</li>
-<li>Improved local model capabilities</li>
-<li>Advanced privacy-preserving techniques</li>
-</ul>
-<h2 id="conclusion">Conclusion</h2>
-<p>TriKal represents a new paradigm in personal AI assistants: a system that’s genuinely helpful without compromising privacy. By combining Smriti’s intelligent organization, NAS’s secure storage, and hybrid AI processing, TriKal creates a powerful yet private second brain that evolves with you.</p>
-<p>The three-component architecture ensures that each part excels in its domain while working seamlessly together. This approach paves the way for a new kind of AI relationship: helpful, private, and deeply personal.</p>
+**TriKal** is a decentralized, privacy-focused life management and AI assistant system. It functions as a second brain, capable of summarizing, classifying, organizing, and proactively assisting with personal, academic, and professional activities.
 
+TriKal combines three core components to create a seamless, intelligent user experience while maintaining complete data privacy:
+
+1.  **Smriti** - The intelligent note-taking and memory management system
+2.  **NAS** - The private, local storage infrastructure
+3.  **AI** - The hybrid intelligence layer (local processing + online generation)
+
+## System Architecture
+
+TriKal is built around a three-component hybrid architecture:
+
+### 1. Smriti (Memory & Notes)
+
+-   Handles note-taking, journaling, and memory organization
+-   Automatically classifies and organizes content into structured categories
+-   Manages project tracking, assignments, goals, and calendar integration
+-   Integrates with messaging platforms like WhatsApp for seamless data capture
+
+### 2. NAS (Storage)
+
+-   Provides private, local storage infrastructure
+-   Hosts the organized memory database
+-   Ensures no personal data leaves your local network
+-   Maintains structured directories for different content types
+
+### 3. AI (Hybrid Intelligence)
+
+-   **Local AI**: Lightweight model for summarization, classification, and privacy-sensitive processing
+-   **Online AI (Gemini)**: Powerful model for content generation, brainstorming, and idea expansion
+-   **Privacy Bridge**: Sanitized summaries allow online AI access without compromising raw data
+
+## Architecture Diagram
+
+```mermaid
+graph TD
+    subgraph "TriKal System"
+        subgraph "Smriti (Memory)"
+            A1[WhatsApp Integration]
+            A2[Voice/Text Input]
+            A3[Calendar & Tasks Sync]
+            B1[Content Classifier]
+            B2[Project Tracker]
+            B3[Journal Manager]
+        end
+        
+        subgraph "NAS (Storage)"
+            C1[Memory Database]
+            C2[/Projects/]
+            C3[/Assignments/]
+            C4[/Journals/]
+            C5[/Goals/]
+            C6[/Calendar/]
+        end
+        
+        subgraph "AI (Intelligence)"
+            D1[Local AI Model]
+            D2[Summarizer]
+            D3[Gemini API]
+            D4[Content Generator]
+        end
+        
+        subgraph "Interfaces"
+            E1[Web UI]
+            E2[Desktop App]
+        end
+    end
+    
+    A1 --> D1
+    A2 --> D1
+    A3 --> D1
+    D1 --> D2
+    D2 --> B1
+    B1 --> C1
+    C1 --> C2
+    C1 --> C3
+    C1 --> C4
+    C1 --> C5
+    C1 --> C6
+    
+    D2 --> D3
+    D3 --> D4
+    D4 --> E1
+    C1 --> E2
+
+```
+
+## Data Flow & Privacy Architecture
+
+```mermaid
+graph TD
+    U1[User Input] --> L1[Local AI Model]
+    L1 --> S1[Sanitized Summary]
+    L1 --> D1[Smriti DB - Private NAS]
+    S1 --> G1[Gemini API]
+    G1 -.-> N1[Note: Gemini never accesses raw data]
+
+```
+
+## Core Features
+
+### Smriti Features
+
+-   **Automatic Content Classification**: Identifies projects, tasks, journals, and goals from conversations
+-   **Intelligent Organization**: Stores content in structured categories automatically
+-   **Context Linking**: Connects related tasks, projects, and memories
+-   **Multi-platform Integration**: WhatsApp, Google Calendar, Google Tasks
+
+### NAS Features
+
+-   **Private Storage**: All personal data remains on your local network
+-   **Structured Organization**: Clean directory structure for different content types
+-   **Sync Capabilities**: Desktop and web app synchronization
+-   **Backup & Security**: Local control over your data
+
+### AI Features
+
+-   **Privacy-First Processing**: Local AI handles all sensitive data
+-   **Smart Summarization**: Creates privacy-safe summaries for online processing
+-   **Content Generation**: Uses Gemini API for writing assistance and brainstorming
+-   **Intelligent Assistance**: Email drafting, message composition, idea expansion
+
+## Component Details
+
+### Smriti (Memory Management)
+
+**Purpose**: Intelligent note-taking and life organization
+
+**Capabilities**:
+
+-   WhatsApp chat analysis and project extraction
+-   Calendar event and task management
+-   Journal and reflection organization
+-   Goal tracking and progress monitoring
+-   Automatic content classification
+
+**Data Structure**:
+
+-   `/Projects/` - Work and personal project tracking
+-   `/Assignments/` - Academic and professional tasks
+-   `/Journals/` - Daily reflections and thoughts
+-   `/Goals/` - Short and long-term objectives
+-   `/Calendar/` - Events and scheduling data
+
+### NAS (Storage Infrastructure)
+
+**Purpose**: Private, local data storage and management
+
+**Features**:
+
+-   Complete data ownership and control
+-   No cloud dependencies for personal information
+-   Fast local access and synchronization
+-   Structured file organization
+-   Backup and recovery capabilities
+
+### AI (Hybrid Intelligence Layer)
+
+**Purpose**: Intelligent processing while maintaining privacy
+
+**Local AI**:
+
+-   Fast summarization using quantized models
+-   Named Entity Recognition (NER)
+-   Content classification
+-   Privacy-sensitive data processing
+
+**Online AI (Gemini)**:
+
+-   Content generation and writing assistance
+-   Brainstorming and idea expansion
+-   Email and message composition
+-   Creative writing support
+
+## User Interfaces
+
+### Web UI
+
+-   Planning and organization dashboard
+-   Content generation tools
+-   Summary and analysis views
+-   Integration management
+
+### Desktop App
+
+-   Direct NAS synchronization
+-   Offline access to memories
+-   Local file management
+-   System configuration
+
+## Roadmap
+
+**Completed Components**:
+
+-   **Smriti**: WhatsApp integration and content classification
+-   **NAS**: Memory storage and organization system
+-   **AI**: Local processing and calendar sync
+
+**In Development**:
+
+-   **AI**: Gemini integration for content generation
+-   **Interfaces**: Web and desktop UI improvements
+-   **Smriti**: Voice command support
+
+## Future Enhancements
+
+### Smriti Expansion
+
+-   Advanced journaling prompts based on memory patterns
+-   Visual timeline of activities and goals
+-   Enhanced project collaboration features
+
+### NAS Improvements
+
+-   Advanced search and retrieval capabilities
+-   Multi-device synchronization
+-   Enhanced backup strategies
+
+### AI Evolution
+
+-   Offline voice assistant integration
+-   Email client integration
+-   Improved local model capabilities
+-   Advanced privacy-preserving techniques
+
+## Conclusion
+
+TriKal represents a new paradigm in personal AI assistants: a system that's genuinely helpful without compromising privacy. By combining Smriti's intelligent organization, NAS's secure storage, and hybrid AI processing, TriKal creates a powerful yet private second brain that evolves with you.
+
+The three-component architecture ensures that each part excels in its domain while working seamlessly together. This approach paves the way for a new kind of AI relationship: helpful, private, and deeply personal.
